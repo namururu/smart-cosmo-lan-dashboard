@@ -3,7 +3,7 @@ import { createRoot } from "react-dom/client";
 import "./styles.css";
 
 const apiHost = `${location.protocol}//${location.hostname}:5174`;
-const apiBase = location.port === "5174" ? "" : apiHost;
+const apiBase = location.port === "5173" ? apiHost : "";
 const wsUrl = `${(apiBase || location.origin).replace(/^http/, "ws")}/ws`;
 const lanModes = [
   { key: "today", label: "今日", apiKind: "halfHour", precision: "today", title: "今日の30分履歴", unitLabel: "30分ごとの積算", endpointLabel: "30分ごと" },
